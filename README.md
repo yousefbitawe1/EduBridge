@@ -24,11 +24,20 @@ flowchart LR
 | 3 | [Use case specifications](docs/03-use-case-specifications.md) |
 | 4 | [Sequence diagrams](docs/04-sequence-diagrams.md) |
 | 5 | [Activity diagrams](docs/05-activity-diagrams.md) |
+| 6 | [Class diagram](docs/06-class-diagram.md) |
+| 7 | [Data model](docs/07-data-model.md) |
 
 Full report: [EduBridge.pdf](EduBridge.pdf)
 
-## Scope
-This repository covers analysis and design. It does not contain an implementation.
+## Prototype
+A small Python prototype (standard library only) implements role-based login, grade entry and grade viewing.
+
+```bash
+python src/edubridge.py                 # demo
+python -m unittest discover -s tests    # tests
+```
+
+The rest of the system is analysis and design only.
 
 ## Author
 **Yousef Bitawi**, An-Najah National University  
