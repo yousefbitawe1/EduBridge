@@ -19,7 +19,7 @@ sequenceDiagram
 sequenceDiagram
   actor T as Teacher
   participant Y as System
-  participant D as Database
+  participant D as Storage
   actor S as Student
   T->>Y: Upload study material
   Y->>D: Store file
